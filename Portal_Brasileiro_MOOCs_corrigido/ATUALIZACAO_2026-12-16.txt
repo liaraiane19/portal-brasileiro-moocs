@@ -1,0 +1,12 @@
+ATUALIZAÇÃO — 16/12/2026
+
+- Corrigida a inclusão das universidades estaduais usando a aba ESTADUAIS da planilha MOOCs.xlsx mais recente.
+- Registros na aba de origem: 234.
+- Cursos efetivamente adicionados ao catálogo: 234.
+- Registros ignorados por duplicidade com a base anterior: 0.
+- Total final do catálogo: 1215 cursos.
+- Classificação CINE Brasil preservada e normalizada para as áreas gerais.
+- Incluídas as fotos de Lia Lima e Fernanda Cristina na seção Nossa equipe.
+- Textos institucionais usam “universidades públicas de ensino superior”, sem a sigla IES.
+- Filtro de certificado padronizado para apenas três opções: Não informado, Sim/Gratuito e Sim/Pago.
+- Variações de caixa e rótulos equivalentes foram consolidadas sem remover cursos.
