@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portal para descoberta de MOOCs e cursos online de universidades públicas brasileiras.">
+  <title>Portal Brasileiro de MOOCs</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Ir para a página inicial">
+      <img src="assets/mooc-logo.png" alt="Logo MOOC Educação Acessível e de Qualidade">
+      <span><strong>Portal Brasileiro de MOOCs</strong><small>Universidades públicas</small></span>
+    </a>
+    <button class="menu-button" id="menuButton" aria-label="Abrir menu">☰</button>
+    <nav id="mainNav">
+      <a href="#inicio">Início</a>
+      <a href="#cursos">Cursos</a>
+      <a href="#universidades">Universidades</a>
+      <a href="#favoritos">Favoritos</a>
+      <a href="#sobre">Sobre nós</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="homePage" class="page">
+      <div class="hero">
+        <div class="hero-content">
+          <h1>Conhecimento aberto em um só lugar</h1>
+          <p>Encontre MOOCs de universidades públicas brasileiras e explore oportunidades de aprendizagem em diferentes áreas do conhecimento.</p>
+          <div class="hero-search">
+            <input id="heroSearch" type="search" placeholder="Ex.: inteligência artificial, saúde, matemática..." aria-label="Pesquisar cursos">
+            <button id="heroSearchButton">Buscar cursos</button>
+          </div>
+          <div class="hero-actions">
+            <a class="button secondary" href="#cursos">Explorar cursos</a>
+            <a class="text-link" href="#sobre">Conheça a iniciativa →</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <img src="assets/mooc-logo.png" alt="">
+        </div>
+      </div>
+
+      <section class="section mooc-explainer">
+        <div class="mooc-copy">
+          <span class="eyebrow">Entenda o formato</span>
+          <h2>O que são MOOCs?</h2>
+          <p>MOOCs (<em>Massive Open Online Courses</em>) são cursos online, abertos e desenvolvidos para alcançar um grande número de participantes. Eles ampliam o acesso ao conhecimento produzido pelas universidades e permitem que cada pessoa aprenda com mais flexibilidade, no seu ritmo e de onde estiver.</p>
+          <p>Nem todos os cursos seguem as mesmas regras: a gratuidade, a emissão de certificado, os prazos e os critérios de aprovação são definidos por cada instituição.</p>
+        </div>
+        <div class="mooc-visual">
+          <img src="assets/mooc-illustration.png" alt="Estudantes conectados a universidades brasileiras por meio da educação online">
+          <div class="notice"><strong>Antes de começar</strong><p>Consulte a página oficial para confirmar disponibilidade, inscrição e certificação.</p></div>
+        </div>
+
+        <div class="mooc-journey" aria-label="Como funciona a experiência com MOOCs">
+          <article class="journey-step">
+            <div class="journey-icon green" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="7" r="4"/><path d="M4.5 21c.7-5 3.3-7.5 7.5-7.5s6.8 2.5 7.5 7.5"/></svg>
+            </div>
+            <div><strong>Você acessa</strong><p>Entre no portal e explore os cursos disponíveis.</p></div>
+          </article>
+          <span class="journey-line" aria-hidden="true"></span>
+          <article class="journey-step">
+            <div class="journey-icon blue" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 5.5c3.5-1.4 6.5-.8 9 1.2v12c-2.5-2-5.5-2.6-9-1.2z"/><path d="M21 5.5c-3.5-1.4-6.5-.8-9 1.2v12c2.5-2 5.5-2.6 9-1.2z"/></svg>
+            </div>
+            <div><strong>Escolhe um curso</strong><p>Navegue pelas áreas e encontre o curso ideal para você.</p></div>
+          </article>
+          <span class="journey-line" aria-hidden="true"></span>
+          <article class="journey-step">
+            <div class="journey-icon yellow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="12" rx="1.5"/><path d="m10 9 5 2.5-5 2.5z"/><path d="M8 21h8M12 17v4"/></svg>
+            </div>
+            <div><strong>Estuda online</strong><p>Acesse os conteúdos quando quiser, de onde estiver.</p></div>
+          </article>
+          <span class="journey-line" aria-hidden="true"></span>
+          <article class="journey-step">
+            <div class="journey-icon teal" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="3" width="16" height="14" rx="1.5"/><path d="M8 7h8M8 11h5"/><path d="m15 15 2 6 2-2 2 .5-2-6"/></svg>
+            </div>
+            <div><strong>Recebe certificado</strong><p>Conclua o curso e obtenha seu certificado de participação.</p></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section themes-section">
+        <div class="section-heading">
+          <div><span class="eyebrow">Classificação CINE Brasil</span><h2>Áreas do conhecimento</h2></div>
+          <a href="#cursos">Ver todos os cursos →</a>
+        </div>
+        <div id="categoryGrid" class="category-grid"></div>
+      </section>
+
+      <section class="section soft">
+        <div class="section-heading">
+          <div><span class="eyebrow">Seleção da base</span><h2>Cursos em destaque</h2></div>
+        </div>
+        <div id="featuredCourses" class="course-grid"></div>
+      </section>
+    </section>
+
+    <section id="coursesPage" class="page hidden">
+      <div class="page-header gradient-header">
+        <div><span class="eyebrow light">Catálogo nacional</span><h1>Cursos</h1><p id="resultsText"></p></div>
+      </div>
+      <div class="catalog-layout">
+        <aside class="filters">
+          <label>Pesquisar<input id="searchInput" type="search" placeholder="Nome, tema ou palavra-chave"></label>
+          <label>Área CINE Brasil<select id="categoryFilter"><option value="">Todas</option></select></label>
+          <label>Universidade<select id="universityFilter"><option value="">Todas</option></select></label>
+          <label>Estado<select id="stateFilter"><option value="">Todos</option></select></label>
+          <label>Certificado<select id="certificateFilter"><option value="">Todos</option></select></label>
+          <label>Ordenar<select id="sortFilter"><option value="name">Nome do curso</option><option value="university">Universidade</option><option value="hours">Carga horária</option></select></label>
+          <button class="button secondary full" id="clearFilters">Limpar filtros</button>
+        </aside>
+        <div>
+          <div id="activeFilters" class="active-filters"></div>
+          <div id="courseGrid" class="course-grid"></div>
+          <div class="pagination"><button id="prevPage">← Anterior</button><span id="pageInfo"></span><button id="nextPage">Próxima →</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="universitiesPage" class="page hidden">
+      <div class="page-header gradient-header"><div><span class="eyebrow light">Instituições participantes</span><h1>Universidades</h1><p>Explore os cursos catalogados por instituição.</p></div></div>
+      <div id="universityGrid" class="university-grid"></div>
+    </section>
+
+    <section id="favoritesPage" class="page hidden">
+      <div class="page-header gradient-header"><div><span class="eyebrow light">Sua seleção</span><h1>Meus favoritos</h1><p>Os favoritos ficam salvos neste navegador.</p></div></div>
+      <div id="favoriteGrid" class="course-grid page-grid"></div>
+    </section>
+
+    <section id="aboutPage" class="page hidden">
+      <div class="about-hero">
+        <h1>Sobre o Projeto e Nossa Pesquisa</h1>
+        <p>Conheça a iniciativa que originou este portal e a pesquisa científica que investiga os MOOCs nas universidades públicas brasileiras.</p>
+      </div>
+
+      <section class="about-section project-section">
+        <div class="about-text">
+          <span class="section-kicker">Sobre o projeto</span>
+          <h2>Conhecimento público, organizado e acessível</h2>
+          <p>Este portal nasceu de uma iniciativa de pesquisa que tem como propósito reunir, em um único lugar, os MOOCs ofertados por Universidades públicas de ensino superior brasileiras.</p>
+          <p>Nosso objetivo é facilitar a descoberta de cursos de qualidade, promover o compartilhamento de conhecimento e incentivar uma educação aberta e acessível para todos.</p>
+          <p>A partir desse esforço, buscamos apoiar estudantes, professores, pesquisadores e a sociedade em geral, contribuindo para o fortalecimento da educação superior pública e da ciência aberta no Brasil.</p>
+        </div>
+        <aside class="cnpq-card cnpq-card-image">
+          <img src="assets/cnpq-card.png" alt="CNPq — Projeto de pesquisa apoiado pelo Conselho Nacional de Desenvolvimento Científico e Tecnológico">
+        </aside>
+      </section>
+
+      <section class="about-section research-section">
+        <div class="about-text wide">
+          <span class="section-kicker">Nossa pesquisa</span>
+          <h2>MOOCs na educação superior pública</h2>
+          <p>Desenvolvemos uma pesquisa científica para compreender o papel das Universidades públicas de ensino superior na oferta de cursos online, abertos e massivos, identificando experiências, desafios, tendências, estratégias e tecnologias adotadas no Brasil.</p>
+        </div>
+        <div class="research-topics">
+          <article><span>01</span><h3>Objetivo</h3><p>Compreender as experiências, os desafios e as tendências dos MOOCs nas universidades públicas brasileiras.</p></article>
+          <article><span>02</span><h3>Abrangência</h3><p>Investigar Instituições Públicas de Ensino Superior e suas plataformas em diferentes regiões do Brasil.</p></article>
+          <article><span>03</span><h3>Impacto esperado</h3><p>Ampliar o acesso ao conhecimento e apoiar iniciativas de educação aberta, inclusiva e de qualidade.</p></article>
+        </div>
+      </section>
+
+      <section class="about-callout">
+        <div><strong>Ciência, educação pública e acesso livre ao conhecimento.</strong><p>Explore as oportunidades reunidas no portal, aprenda e compartilhe.</p></div>
+        <a class="button" href="#cursos">Explorar cursos</a>
+      </section>
+    </section>
+
+    <section id="detailPage" class="page hidden"><div id="courseDetail"></div></section>
+  </main>
+
+  <footer>
+    <div class="footer-brand"><img src="assets/mooc-logo.png" alt=""><div><strong>Portal Brasileiro de MOOCs</strong><p>Conhecimento aberto em um só lugar.</p></div></div>
+    <p>Os cursos são oferecidos pelas instituições responsáveis. Confirme disponibilidade, inscrição e certificação na página oficial.</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
